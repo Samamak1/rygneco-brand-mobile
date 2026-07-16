@@ -25,8 +25,8 @@ This repository documents program direction and artifacts. It does not claim tha
 | Artifact / contribution | Owner / creator | Status |
 |---|---|---|
 | Rebrand problem, product narrative, requirements, and review criteria | Sama Mushtaq | Program leadership |
-| Technical leadership and mobile implementation contributions | Leila Meyer, co-founder / CEO / lead developer | Collaborative implementation |
-| Final logo and business-card production files | RYGNeco collaboration; precise designer credit should be confirmed before publication | Final/archive assets |
+| Technical leadership and mobile implementation contributions | Co-founder / technical lead | Collaborative implementation; individual identity withheld in this public case |
+| Final logo and business-card production files | RYGNeco collaboration; no individual production credit asserted | Final/archive assets |
 | Early visual explorations in `logo/concepts/` | Mixed concept work, including explicitly AI-assisted studies | Exploratory, not sole-authored work |
 | Mobile screenshots | Captures of the RYGNeco mobile web experience | QA/prototype evidence |
 | Metrics and service claims visible in screenshots | Demonstration marketing content unless separately sourced | Not operating evidence |
@@ -39,7 +39,7 @@ Commit history shows who added files to GitHub; it should not be used as the sol
 logo/            Final logo files and concepts/
 palette/         Founding color reference
 business-card/   Circuit-board card-back design
-mobile-concept/  Twelve iPhone captures of the mobile experience
+mobile-concept/  Eight iPhone captures of the mobile experience
 ```
 
 ### Final mark
@@ -81,13 +81,12 @@ These files show the search space. They should not be interpreted as final work 
 
 ## Mobile experience and QA evidence
 
-The twelve captures in `mobile-concept/` walk through the responsive experience from hero to footer:
+The eight retained captures in `mobile-concept/` walk through the responsive experience from hero to footer. Four captures were removed from the public archive rather than relying on a README disclaimer: two contained unsupported impact counters and two displayed unsupported certification-oriented service copy.
 
 | Capture range | Experience area | What it helps review |
 |---|---|---|
 | `IMG_6886` - `IMG_6887` | Hero and navigation | Mobile hierarchy, navigation width, primary CTA, and headline readability |
-| `IMG_6888` - `IMG_6891` | Service cards | Service grouping, icon consistency, content density, and swipe/scroll behavior |
-| `IMG_6892` - `IMG_6893` | Impact-counter section | Metric hierarchy and responsive layout; displayed values are demonstration content |
+| `IMG_6888` - `IMG_6889` | Service cards | Service grouping, icon consistency, content density, and swipe/scroll behavior |
 | `IMG_6894` - `IMG_6895` | Process flow | Schedule, collect, process, and report handoff |
 | `IMG_6895` - `IMG_6897` | Footer | Link grouping, contact hierarchy, social icons, and responsive edge cases |
 
@@ -99,8 +98,8 @@ Some captures include horizontal pans created while checking breakpoint behavior
 |---|---|---|
 | Final brand artifacts | Logo files, palette reference, and business-card design exist | Exclusive authorship, trademark registration, or legal clearance |
 | Program-decision artifacts | Concept alternatives and a documented rebrand rationale | Formal legal opinion or jurisdiction-by-jurisdiction trademark conclusion |
-| Responsive QA evidence | Twelve captures of the mobile experience across page sections | Automated accessibility results, production analytics, or conversion impact |
-| Demonstration content | Intended presentation of services, process, counters, and report handoff | Verified partners, device counts, weights, refurbishment/recycling outcomes, certifications, or client results |
+| Responsive QA evidence | Eight retained captures of the mobile experience across page sections | Automated accessibility results, production analytics, or conversion impact |
+| Demonstration content | Intended presentation of services, process, and report handoff | Verified partners, device counts, weights, refurbishment/recycling outcomes, certifications, or client results |
 
 ## Decisions and tradeoffs
 
@@ -123,8 +122,8 @@ Before reusing or redistributing an asset:
 
 ## Limitations
 
-- Screenshot counters and named service outcomes are demonstration content, not operational results.
-- References to professional or certified reporting in screenshot copy are product-positioning language, not evidence of certification.
+- Four screenshots containing unsupported counters or certification-oriented copy were removed; any remaining service language is prototype positioning, not operational evidence.
+- Screenshots containing certification-oriented reporting copy were removed from the public archive; no certification evidence is included here.
 - Preliminary name screening is not a substitute for legal clearance or trademark registration.
 - Responsive screenshots do not establish production performance, security, accessibility, or browser compatibility.
 - No repository license is currently identified in this archive; reuse requires explicit permission and verified contributor rights.
