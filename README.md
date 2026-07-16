@@ -1,58 +1,130 @@
-# RYGNeco Brand System & Mobile Experience
+# RYGNeco Brand System and Mobile Experience - Program Case Study
 
-Brand identity assets and the mobile experience for **RYGNeco**, an e-waste recycling startup. Built within RYGNeco (co-founded with Leila Meyer, CEO & lead developer), 2025.
+> **Status:** Brand-system archive and mobile-experience prototype from 2025. Screenshots contain demonstration marketing content. They do not verify operating scale, customer outcomes, certifications, data-destruction capability, environmental results, or production readiness.
 
+## Business problem
+
+RYGNeco needed a distinct identity and a clear mobile story for an e-waste operating model that combined pickup, device handling, disposition records, and client reporting. The earlier VIBAeco name also created protectability concerns during preliminary screening, making an early rebrand less costly than continuing to build equity in a name with avoidable risk.
+
+The program objective was broader than producing a logo: align the name, visual system, service narrative, mobile hierarchy, calls to action, and product-reporting handoff around one coherent customer experience.
+
+## Sama Mushtaq's mandate
+
+As co-founder and program lead, **Sama Mushtaq** was responsible for connecting operating strategy to the brand and mobile experience. His mandate included:
+
+- framing the rebrand decision and the product story it needed to support;
+- translating service workflows into page hierarchy, content requirements, and calls to action;
+- coordinating brand, design, and development contributions;
+- reviewing concepts against clarity, distinctiveness, scalability, and mobile usability;
+- using responsive captures to identify breakpoint, navigation, content, and handoff issues.
+
+This repository documents program direction and artifacts. It does not claim that Sama personally illustrated every concept, designed every production asset, or implemented every page.
+
+## Contributor and artifact boundaries
+
+| Artifact / contribution | Owner / creator | Status |
+|---|---|---|
+| Rebrand problem, product narrative, requirements, and review criteria | Sama Mushtaq | Program leadership |
+| Technical leadership and mobile implementation contributions | Leila Meyer, co-founder / CEO / lead developer | Collaborative implementation |
+| Final logo and business-card production files | RYGNeco collaboration; precise designer credit should be confirmed before publication | Final/archive assets |
+| Early visual explorations in `logo/concepts/` | Mixed concept work, including explicitly AI-assisted studies | Exploratory, not sole-authored work |
+| Mobile screenshots | Captures of the RYGNeco mobile web experience | QA/prototype evidence |
+| Metrics and service claims visible in screenshots | Demonstration marketing content unless separately sourced | Not operating evidence |
+
+Commit history shows who added files to GitHub; it should not be used as the sole basis for design authorship.
+
+## Asset inventory
+
+```text
+logo/            Final logo files and concepts/
+palette/         Founding color reference
+business-card/   Circuit-board card-back design
+mobile-concept/  Twelve iPhone captures of the mobile experience
 ```
-logo/            Final logo files + concepts/ (early explorations)
-palette/         Brand color palette reference
-business-card/   Business card design
-mobile-concept/  12 iPhone captures of the RYGNeco mobile experience
-```
 
-## The mark
+### Final mark
 
-The RYGNeco wordmark sets "R" and "GNeco" in deep teal, with the **Y drawn as a two-leaf sprout in orange** - a seedling growing out of the name. It captures the whole pitch in one glyph: electronics get a second life, growth comes from what others throw away. Files in `logo/`:
+The final wordmark uses deep teal lettering and an orange two-leaf sprout as the `Y`. The direction links second-life electronics with renewal without relying on a literal circuit-board symbol in the primary mark.
 
-- `final-logo.png` - horizontal wordmark, transparent background (4320x1500)
-- `logo-full-transparent.png` - full lockup, square, transparent (4320x4320)
-- `logo-y-mark-transparent.png` - the Y/leaf mark alone, for avatars and favicons
-- `logo.png` - square lockup variant
+Files include:
 
-## Palette
+- `logo/final-logo.png` - horizontal transparent wordmark, 4320 x 1500
+- `logo/logo-full-transparent.png` - square transparent lockup, 4320 x 4320
+- `logo/logo-y-mark-transparent.png` - standalone leaf/Y mark
+- `logo/logo.png` - square lockup variant
 
-`palette/color-palette.png` is the founding color reference: a macro shot of an orange flower against teal, distilled into five swatches - golden yellow, bright teal, vivid orange, deep teal, and near-black ink. The teal family carries the product UI and website; orange is reserved for the leaf mark and accents. The web build standardized on: primary teal `#0d9488`, deep teal `#0f766e`, light teal `#5eead4`.
+### Palette
 
-## Logo concepts (`logo/concepts/`)
+`palette/color-palette.png` is the founding visual reference: orange floral detail against teal, reduced into yellow, teal, orange, deep teal, and near-black values. The web implementation standardized around:
 
-Early explorations kept for the record, including AI-assisted concept studies:
+- primary teal: `#0d9488`
+- deep teal: `#0f766e`
+- light teal: `#5eead4`
 
-- `concept-g-circuit-leaf.*` - a "G" built from PCB traces with a living leaf growing from it
-- `concept-n-circuit-leaf.png` / `concept-n-leaves.webp` - circuit-board and leafy "N" studies
-- `concept-circuit-wordmark-*.webp` - wordmark set on weathered circuit-board texture
-- `concept-abstract-petals*.png` - an abstract multicolor petal mark on dark navy
+Orange was reserved for the leaf mark and selected accents so the identity could remain recognizable without overwhelming operational screens.
 
-The final direction traded the literal circuit boards for the cleaner sprout-as-Y wordmark, keeping the circuitry motif for print collateral.
+### Concept studies
 
-## Business card
+`logo/concepts/` preserves early directions for decision traceability:
 
-`business-card/card-back-circuit-board.png` - card back design: white PCB traces on brand teal with a knocked-out monogram, tying the print collateral back to the e-waste story.
+- circuit-and-leaf letter studies;
+- textured circuit-board wordmarks;
+- abstract petal marks;
+- transparent and raster variants;
+- explicitly AI-assisted concept explorations.
 
-## Mobile experience (`mobile-concept/`)
+These files show the search space. They should not be interpreted as final work or exclusively human-authored illustrations.
 
-Twelve iPhone captures (1179x2556) walking through the RYGNeco mobile web experience at rygneco.com, top of page to footer:
+### Business-card artifact
 
-- **IMG_6886-6887 - Hero.** Sticky white nav (Schedule A Pickup, How It Works, Join Us, About Us, Contact) under a teal status bar; headline "Responsible E-Waste Recycling for a Cleaner Tomorrow!" with intro copy and a teal SCHEDULE A PICKUP button. 6887 pans across to show the full nav.
-- **IMG_6888-6891 - What We Offer.** Four service cards, each with a circular teal icon: Pickup Service (truck), Secure Data Destruction (shield - "professional data wiping and destruction with certified reporting"), Responsible Recycling (recycle mark), and Corporate Solutions (office building - "tailored programs for businesses of all sizes").
-- **IMG_6892-6893 - Impact counters.** "We take pride in our numbers": 1,560 e-waste partners, 1,560 devices collected, 5,428 kg total weight, 870 devices refurbished, 690 devices recycled.
-- **IMG_6894-6895 - Our Process.** Step cards: Schedule (book online), Collect (safe pickup), Process (recycle or refurbish), and Impact - which offers a "View Sample Report" CTA that hands off to the RYGNeco reporting engine.
-- **IMG_6895-6897 - Footer.** Deep-teal footer with the wordmark, Explore / E-Waste / Contact link groups, info@rygneco.com, and Instagram, Facebook, X, and LinkedIn icons; © 2025 RYGNeco.
+`business-card/card-back-circuit-board.png` uses white PCB traces against brand teal with a knocked-out monogram. It keeps the circuitry motif in collateral while allowing the primary wordmark to remain simpler.
 
-An accessibility widget is pinned bottom-right on every screen. A couple of captures include horizontal pans taken while QA-ing breakpoint behavior.
+## Mobile experience and QA evidence
 
-## From VIBAeco to RYGNeco
+The twelve captures in `mobile-concept/` walk through the responsive experience from hero to footer:
 
-The company launched in early 2025 as **VIBAeco**. As the brand started to take hold, trademark screening across key jurisdictions surfaced conflicts with existing marks - and rather than pour equity into a name that could not be cleanly protected, the team chose to rename. The rebrand produced RYGNeco: a new name, the sprout-as-Y wordmark, and the teal identity documented in this repo. It was an early, practical lesson that IP diligence belongs at the start of brand work, not the end.
+| Capture range | Experience area | What it helps review |
+|---|---|---|
+| `IMG_6886` - `IMG_6887` | Hero and navigation | Mobile hierarchy, navigation width, primary CTA, and headline readability |
+| `IMG_6888` - `IMG_6891` | Service cards | Service grouping, icon consistency, content density, and swipe/scroll behavior |
+| `IMG_6892` - `IMG_6893` | Impact-counter section | Metric hierarchy and responsive layout; displayed values are demonstration content |
+| `IMG_6894` - `IMG_6895` | Process flow | Schedule, collect, process, and report handoff |
+| `IMG_6895` - `IMG_6897` | Footer | Link grouping, contact hierarchy, social icons, and responsive edge cases |
 
-## Attribution
+Some captures include horizontal pans created while checking breakpoint behavior. The accessibility widget visible in the captures is part of the experience, but its presence does not establish conformance with any accessibility standard.
 
-Brand and mobile work produced within RYGNeco (co-founded with Leila Meyer, CEO & lead developer), 2025.
+## Evidence taxonomy
+
+| Evidence class | What this repository shows | What it does not show |
+|---|---|---|
+| Final brand artifacts | Logo files, palette reference, and business-card design exist | Exclusive authorship, trademark registration, or legal clearance |
+| Program-decision artifacts | Concept alternatives and a documented rebrand rationale | Formal legal opinion or jurisdiction-by-jurisdiction trademark conclusion |
+| Responsive QA evidence | Twelve captures of the mobile experience across page sections | Automated accessibility results, production analytics, or conversion impact |
+| Demonstration content | Intended presentation of services, process, counters, and report handoff | Verified partners, device counts, weights, refurbishment/recycling outcomes, certifications, or client results |
+
+## Decisions and tradeoffs
+
+- **Rebrand early:** respond to preliminary protectability concerns before investing further in the prior name.
+- **Simplify the primary mark:** move literal circuitry out of the wordmark and retain it as a supporting motif.
+- **Use restrained accent color:** keep teal dominant for operational trust and orange distinctive for the leaf mark.
+- **Design around the mobile journey:** review navigation, service grouping, process explanation, and report handoff as one sequence.
+- **Keep explorations:** preserve rejected and AI-assisted concepts to show why the final direction was selected.
+
+## Viewing and reuse
+
+This is an asset repository; no build step is required. Open the PNG, WebP, or iPhone capture files directly.
+
+Before reusing or redistributing an asset:
+
+1. confirm the creator and contribution method;
+2. confirm RYGNeco has the right to publish or license it;
+3. preserve AI-assisted and third-party attribution where applicable;
+4. do not treat screenshot copy or counters as current service claims.
+
+## Limitations
+
+- Screenshot counters and named service outcomes are demonstration content, not operational results.
+- References to professional or certified reporting in screenshot copy are product-positioning language, not evidence of certification.
+- Preliminary name screening is not a substitute for legal clearance or trademark registration.
+- Responsive screenshots do not establish production performance, security, accessibility, or browser compatibility.
+- No repository license is currently identified in this archive; reuse requires explicit permission and verified contributor rights.
